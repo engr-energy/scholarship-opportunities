@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-28",
+  "last_updated": "2026-11-29",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -121,6 +121,72 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 87,
+      "title": "CAS-ANSO Scholarship 2027 — Fully Funded Master's at USTC / UCAS",
+      "provider": "Chinese Academy of Sciences / ANSO",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://ic.ustc.edu.cn/?news=6323",
+      "summary": "Fully funded master's at USTC, UCAS or CAS institutes covering tuition, health insurance, a visa allowance and travel, plus a CNY 3,000 monthly stipend.",
+      "found_at": "2026-11-29T02:17:52.887Z"
+    },
+    {
+      "id": 86,
+      "title": "Türkiye Burslari (Türkiye Scholarships) 2027 — Fully Funded Master's in Turkey",
+      "provider": "Republic of Türkiye (YTB)",
+      "country": "Türkiye",
+      "type": "Masters",
+      "deadline": "2027-02-20",
+      "link": "https://hecupdates.com/turkiye-burslari-scholarship-2027-fully-funded-pakistani-students/",
+      "summary": "Fully funded master's in Turkey covering tuition, a monthly stipend, accommodation, health insurance and flights, plus a one-year Turkish language course, with applications opening 10 January 2027.",
+      "found_at": "2026-11-29T02:17:52.849Z"
+    },
+    {
+      "id": 85,
+      "title": "KAIST Scholarship for International Graduate Students — Fall 2027 Entry",
+      "provider": "KAIST",
+      "country": "South Korea",
+      "type": "Masters",
+      "deadline": "2027-02-05",
+      "link": "https://www.scholaroutlook.com/scholarships/kaist-scholarship-for-international-graduate-students-fall-2027-entry?back=close_from%3D2026-11-24%26page%3D12%26sort%3Ddeadline&lang=en",
+      "summary": "English-taught master's in South Korea with the KAIST Scholarship covering full tuition and national health insurance plus a monthly stipend for about 94% of international students.",
+      "found_at": "2026-11-29T02:17:52.820Z"
+    },
+    {
+      "id": 84,
+      "title": "DENSYS 2.0 Erasmus Mundus Joint Master 2027–29 — Decentralised Smart Energy Systems",
+      "provider": "Erasmus Mundus / Université de Lorraine",
+      "country": "France",
+      "type": "Masters",
+      "deadline": "2027-01-27",
+      "link": "https://www.meritleaders.org/scholarships/densys-2-0-erasmus-mundus-joint-master-2027-29-decentralised-smart-energy-systems",
+      "summary": "Two-year Erasmus Mundus joint master in decentralised and smart energy systems and renewable energy integration, with a scholarship covering tuition and living costs.",
+      "found_at": "2026-11-29T02:17:52.792Z"
+    },
+    {
+      "id": 83,
+      "title": "CERN Summer Student Programme 2027 — Paid Research Placement in Geneva",
+      "provider": "CERN",
+      "country": "Switzerland",
+      "type": "Internship",
+      "deadline": "2027-01-21",
+      "link": "https://riseupall.org/internships-careers/cern-summer-student-programme-2027/",
+      "summary": "Paid 8–13 week summer research placement in Geneva for bachelor's/master's physics, engineering and computing students, paying CHF 94 per day plus travel help and health insurance.",
+      "found_at": "2026-11-29T02:17:52.766Z"
+    },
+    {
+      "id": 82,
+      "title": "Chinese Government Scholarship (CSC) 2027/28 — Pakistan via HEC",
+      "provider": "China Scholarship Council / HEC Pakistan",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-01-05",
+      "link": "https://wsscholar4u.com/scholarships-in-china-for-international-students/",
+      "summary": "Fully funded master's in China covering tuition, on-campus housing, medical insurance and a CNY 3,000 monthly stipend, with the Pakistan HEC route closing 5 January 2027.",
+      "found_at": "2026-11-29T02:17:52.723Z"
+    },
     {
       "id": 81,
       "title": "DESY Summer Student Programme 2027",
@@ -703,72 +769,6 @@
       "link": "https://parwaz.tech/posting/dalian-university-of-technology-csc-scholarship-2027-fully/",
       "summary": "Fully funded CSC scholarship covering tuition, on-campus accommodation, medical insurance and a 3,000 CNY/month master's stipend for Sep 2027 entry.",
       "found_at": "2026-11-13T02:18:35.204Z"
-    },
-    {
-      "id": 27,
-      "title": "Erasmus Mundus REM 2027 — Renewable Energy in the Marine Environment",
-      "provider": "Erasmus Mundus / University of the Basque Country",
-      "country": "Spain, United Kingdom, Norway, France",
-      "type": "Masters",
-      "deadline": "2027-02-15",
-      "link": "https://www.mastersportal.com/studies/285911/renewable-energy-in-the-marine-environment.html",
-      "summary": "Two-year Erasmus Mundus joint master's training engineers for offshore renewable energy systems, with Erasmus Mundus scholarships available for the Sep 2027 cohort.",
-      "found_at": "2026-11-13T02:18:35.170Z"
-    },
-    {
-      "id": 26,
-      "title": "Gates Cambridge Scholarship 2027/28 — Fully Funded Postgraduate at Cambridge",
-      "provider": "Gates Cambridge Trust, University of Cambridge",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://www.careershelpdesk.com/gates-cambridge-scholarship/",
-      "summary": "Full-cost scholarship for eligible postgraduate study at Cambridge covering tuition, maintenance and travel, with the international funding deadline on 8 Dec 2026 or 6 Jan 2027 depending on the chosen course.",
-      "found_at": "2026-11-13T02:18:35.141Z"
-    },
-    {
-      "id": 25,
-      "title": "Commonwealth Shared Scholarships 2027/28 — Fully Funded Master's in the UK",
-      "provider": "Commonwealth Scholarship Commission (UK)",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://parwaz.tech/posting/commonwealth-shared-scholarships-2027-28-fully-funded/",
-      "summary": "Fully funded one-year taught master's in the UK covering tuition, return airfare and a living stipend, applied for through a participating UK university for study starting Sep/Oct 2027.",
-      "found_at": "2026-11-13T02:18:35.093Z"
-    },
-    {
-      "id": 24,
-      "title": "Gates Cambridge Scholarship 2027-28",
-      "provider": "Gates Cambridge Trust / University of Cambridge",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://www.scholarshipledger.com/blog/gates-cambridge-scholarship-2027-28-a-complete-guide-for-pakistani-applicants",
-      "summary": "Full-cost scholarship covering Cambridge fees, maintenance, flights, visa and health surcharge for eligible full-time master's/PhD study starting October 2027, with international-round course deadlines of 8 December 2026 or 6 January 2027.",
-      "found_at": "2026-11-12T02:18:06.798Z"
-    },
-    {
-      "id": 23,
-      "title": "Stipendium Hungaricum Scholarship 2027-2028",
-      "provider": "Government of Hungary / Tempus Public Foundation",
-      "country": "Hungary",
-      "type": "Masters",
-      "deadline": "2027-01-15",
-      "link": "https://www.ieltstechnique.com/2026/11/stipendium-hungaricum-scholarship-2027-how-to-apply.html",
-      "summary": "Fully funded Hungarian government scholarship covering tuition, housing, healthcare and a monthly stipend for master's study, requiring both the Tempus portal application and HEC Pakistan nomination.",
-      "found_at": "2026-11-12T02:18:06.779Z"
-    },
-    {
-      "id": 22,
-      "title": "Tongji University CSC Scholarship 2027-2028",
-      "provider": "Chinese Government Scholarship (CSC) / Tongji University",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2026-12-20",
-      "link": "https://www.scholarshipsads.com/tongji-university-chinese-government-scholarship",
-      "summary": "Fully funded CSC Type B High-Level Postgraduate master's/PhD at Tongji University in Shanghai for Fall 2027 entry, covering tuition and living support.",
-      "found_at": "2026-11-12T02:18:06.760Z"
     }
   ],
   "documents": [
