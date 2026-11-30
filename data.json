@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29",
+  "last_updated": "2026-11-30",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -121,6 +121,28 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 89,
+      "title": "Stipendium Hungaricum Scholarship 2027–28 — Hungary",
+      "provider": "Tempus Public Foundation / Government of Hungary",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-01-15",
+      "link": "https://academiamag.com/scholarships/hungary-scholarship-for-pakistani-students-2027/",
+      "summary": "Fully funded master's in Hungary covering tuition, housing support, healthcare and a monthly stipend; requires both the Hungarian portal application and HEC sending-partner nomination.",
+      "found_at": "2026-11-30T02:17:37.893Z"
+    },
+    {
+      "id": 88,
+      "title": "Commonwealth Shared Scholarships 2027/28 — UK Master's",
+      "provider": "Commonwealth Scholarship Commission (UK)",
+      "country": "United Kingdom",
+      "type": "Masters",
+      "deadline": "2026-12-08",
+      "link": "https://engineeralerts.com/international-scholarships/commonwealth-shared-scholarships/",
+      "summary": "Fully funded one-year UK master's for Pakistani students, covering full tuition, return airfare and a monthly stipend of £1,712 (£2,000 in London).",
+      "found_at": "2026-11-30T02:17:37.827Z"
+    },
     {
       "id": 87,
       "title": "CAS-ANSO Scholarship 2027 — Fully Funded Master's at USTC / UCAS",
@@ -747,28 +769,6 @@
       "link": "https://www.scholarship.ac.pk/scholarship/stipendium-hungaricum/",
       "summary": "Fully funded Hungarian government scholarship covering tuition and a monthly stipend for master's study, requiring applications on both the Hungarian portal and the HEC Pakistan portal, with the 2027/28 call not yet published as of 13 Nov 2026.",
       "found_at": "2026-11-13T02:18:35.249Z"
-    },
-    {
-      "id": 29,
-      "title": "HUST CSC Scholarship 2027 — Fully Funded Master's/PhD in China (incl. Silk Road, Pakistan eligible)",
-      "provider": "Chinese Government Scholarship (CSC) / Huazhong University of Science and Technology",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-02-25",
-      "link": "https://marwatspeaks.com/hust-csc-scholarship-2027-fully-funded-complete-guide-for-masters-phd/",
-      "summary": "Fully funded CSC scholarship covering tuition, accommodation and a monthly stipend, with Pakistan explicitly eligible under the Silk Road Program for Sep 2027 entry.",
-      "found_at": "2026-11-13T02:18:35.228Z"
-    },
-    {
-      "id": 28,
-      "title": "Dalian University of Technology CSC Scholarship 2027 — Fully Funded Master's/PhD in China",
-      "provider": "Chinese Government Scholarship (CSC) / Dalian University of Technology",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-02-15",
-      "link": "https://parwaz.tech/posting/dalian-university-of-technology-csc-scholarship-2027-fully/",
-      "summary": "Fully funded CSC scholarship covering tuition, on-campus accommodation, medical insurance and a 3,000 CNY/month master's stipend for Sep 2027 entry.",
-      "found_at": "2026-11-13T02:18:35.204Z"
     }
   ],
   "documents": [
