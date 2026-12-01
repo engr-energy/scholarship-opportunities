@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-30",
+  "last_updated": "2026-12-01",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -121,6 +121,39 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 92,
+      "title": "RESCO Erasmus Mundus Joint Master 2027–2029 — Renewable Energy and Sustainable Construction",
+      "provider": "Erasmus Mundus",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://erasmusscholarship.com/erasmus-mundus-resco-scholarship/",
+      "summary": "A two-year Erasmus Mundus Joint Master in renewable energy and sustainable construction with a full tuition waiver and a €1,400 monthly allowance, open to applicants from any country with applications closing in February 2027 (exact day not yet published).",
+      "found_at": "2026-12-01T02:17:36.039Z"
+    },
+    {
+      "id": 91,
+      "title": "Gates Cambridge Scholarship 2027/28 — Fully Funded Master's at Cambridge",
+      "provider": "Gates Cambridge Trust",
+      "country": "United Kingdom",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://myedegree.com/guides/how-to-apply-gates-cambridge-2027/",
+      "summary": "A full-cost scholarship for a postgraduate degree at the University of Cambridge, open to citizens of any country outside the UK, applied for inside the Cambridge course application with the international round closing 8 December 2026 or 6 January 2027 depending on the course.",
+      "found_at": "2026-12-01T02:17:36.012Z"
+    },
+    {
+      "id": 90,
+      "title": "Chinese Government Scholarship (CSC Type B) 2027 — Zhejiang University",
+      "provider": "Zhejiang University / China Scholarship Council",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2026-12-31",
+      "link": "https://propakistani.pk/2026/11/26/pakistani-students-can-apply-for-masters-and-phd-scholarships-in-china-for-2027/",
+      "summary": "Fully funded master's (and PhD) study at Zhejiang University under CSC Type B, covering tuition, accommodation and a monthly stipend, with applications open now for the 2027 session.",
+      "found_at": "2026-12-01T02:17:35.960Z"
+    },
     {
       "id": 89,
       "title": "Stipendium Hungaricum Scholarship 2027–28 — Hungary",
@@ -736,39 +769,6 @@
       "link": "http://dkjobs-blog.blogspot.com/2026/11/chinese-government-scholarship-csc-2027.html",
       "summary": "A fully funded Chinese Government Scholarship for Pakistani students (61 seats including 21 master's) covering full tuition, free university dormitory, a monthly stipend and medical insurance for study starting September 2027.",
       "found_at": "2026-11-14T02:17:34.267Z"
-    },
-    {
-      "id": 32,
-      "title": "Erasmus Mundus STEPS — Sustainable Transportation and Electric Power Systems 2027-2029",
-      "provider": "Erasmus Mundus / University of Oviedo",
-      "country": "Spain / Europe",
-      "type": "Masters",
-      "deadline": "2027-01-08",
-      "link": "https://www.workabroadlink.com/blog/erasmus-mundus-steps-scholarship-2027-fully-funded-masters-in-sustainable-transportation-and-electric-power-systems/",
-      "summary": "A two-year Erasmus Mundus joint master's in renewable energy, electric power systems and electric mobility, with scholarships covering tuition plus a €1,400 monthly living allowance for up to 24 months.",
-      "found_at": "2026-11-14T02:17:34.213Z"
-    },
-    {
-      "id": 31,
-      "title": "Global Korea Scholarship (GKS) Graduate 2027 — Fully Funded Master's in South Korea",
-      "provider": "NIIED, Government of South Korea",
-      "country": "South Korea",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://koreaadmit.com/scholarships/gks-graduate",
-      "summary": "Fully funded Korean government scholarship covering tuition, airfare and a monthly stipend plus one year of Korean language training, with graduate applications expected to open in Feb 2027 and no single confirmed deadline yet.",
-      "found_at": "2026-11-13T02:18:35.269Z"
-    },
-    {
-      "id": 30,
-      "title": "Stipendium Hungaricum 2027/28 — Fully Funded Master's in Hungary (via HEC Pakistan)",
-      "provider": "Government of Hungary / Tempus Public Foundation",
-      "country": "Hungary",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://www.scholarship.ac.pk/scholarship/stipendium-hungaricum/",
-      "summary": "Fully funded Hungarian government scholarship covering tuition and a monthly stipend for master's study, requiring applications on both the Hungarian portal and the HEC Pakistan portal, with the 2027/28 call not yet published as of 13 Nov 2026.",
-      "found_at": "2026-11-13T02:18:35.249Z"
     }
   ],
   "documents": [
