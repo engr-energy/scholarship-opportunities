@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-01",
+  "last_updated": "2026-12-02",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -121,6 +121,28 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 94,
+      "title": "Erasmus Mundus REM PLUS 2 — Renewable Energy in the Marine Environment 2027-29",
+      "provider": "Erasmus Mundus / REM PLUS consortium",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-01-29",
+      "link": "https://fisheriesindia.com/2026/11/ocean-energy-masters-europe-1400-month-apply-jan-29.html",
+      "summary": "Fully funded two-year Erasmus Mundus master's in marine renewable energy across four European universities, covering tuition and paying EUR 1,400 per month for up to 24 months.",
+      "found_at": "2026-12-02T02:17:26.385Z"
+    },
+    {
+      "id": 93,
+      "title": "Stipendium Hungaricum Scholarship 2027-28 — Master's in Hungary",
+      "provider": "Tempus Public Foundation / Government of Hungary",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-01-15",
+      "link": "https://opportunitycornors.com/stipendium-hungaricum-scholarship-2027-28-hungary/",
+      "summary": "Fully funded master's in Hungary covering full tuition, a monthly stipend, housing support and health insurance, with final-year students able to apply if they submit their degree by 1 August 2027.",
+      "found_at": "2026-12-02T02:17:26.336Z"
+    },
     {
       "id": 92,
       "title": "RESCO Erasmus Mundus Joint Master 2027–2029 — Renewable Energy and Sustainable Construction",
@@ -747,28 +769,6 @@
       "link": "https://scholarships.af/opportunity/erasmus-mundus-joint-master-degree-scholarship-in-e-pico/?sector_cat=engineering",
       "summary": "Fully funded two-year Erasmus Mundus joint master's in electric vehicle propulsion and control, with a monthly stipend of €1,400 for up to 24 months across Centrale Nantes, L'Aquila, Kiel and Bucharest.",
       "found_at": "2026-11-15T02:18:35.744Z"
-    },
-    {
-      "id": 34,
-      "title": "Chinese Government Scholarship (CSC) Type A via HEC 2027-28",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://www.hec.gov.pk/english/scholarshipsgrants/lao/CGSP/Pages/default.aspx",
-      "summary": "Fully funded master's study in China covering full tuition, free university dormitory, a monthly stipend and comprehensive medical insurance, with 61 seats for Pakistan (21 master's) and study starting September 2027.",
-      "found_at": "2026-11-15T02:18:35.687Z"
-    },
-    {
-      "id": 33,
-      "title": "Chinese Government Scholarship (CSC) 2027-28 via HEC Pakistan — Type A",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "http://dkjobs-blog.blogspot.com/2026/11/chinese-government-scholarship-csc-2027.html",
-      "summary": "A fully funded Chinese Government Scholarship for Pakistani students (61 seats including 21 master's) covering full tuition, free university dormitory, a monthly stipend and medical insurance for study starting September 2027.",
-      "found_at": "2026-11-14T02:17:34.267Z"
     }
   ],
   "documents": [
