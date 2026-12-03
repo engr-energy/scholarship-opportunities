@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-02",
+  "last_updated": "2026-12-03",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -121,6 +121,39 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 97,
+      "title": "Fulbright Degree Program Pakistan (USEFP) — 2028 round",
+      "provider": "USEFP / U.S. Government",
+      "country": "United States",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://pakera.pk/fulbright-scholarship-pakistan-apply/",
+      "summary": "Fully funded master's in the United States covering tuition, textbooks, airfare, living stipend and health insurance; the 2027 round closed 1 April 2026 and the 2028 round is not yet announced, so watch USEFP for the next call.",
+      "found_at": "2026-12-03T02:17:15.447Z"
+    },
+    {
+      "id": 96,
+      "title": "RESCO Erasmus Mundus Joint Master in Renewable Energy and Sustainable Construction 2027-29",
+      "provider": "Erasmus Mundus (INSA Rouen Normandie consortium)",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/387-erasmus-mundus-erasmus-mundus-joint-master-in-renewable-energy-and-sustainable-construction-resco-2027-2029-intake",
+      "summary": "Two-year Erasmus Mundus Joint Master combining renewable energy technologies and sustainable building design, with full tuition coverage and a €1,400/month scholarship for 24 months; applications open now with a February 2027 deadline (exact day not yet published).",
+      "found_at": "2026-12-03T02:17:15.425Z"
+    },
+    {
+      "id": 95,
+      "title": "Chinese Government Scholarship (CSC) Type-A 2027-28 via HEC",
+      "provider": "China Scholarship Council / HEC Pakistan",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-01-05",
+      "link": "https://engineeralerts.com/international-scholarships/chinese-government-scholarship/",
+      "summary": "Fully funded master's in China for Pakistani nationals (21 master's seats in Pakistan's 61-seat quota), covering tuition, accommodation, medical insurance and a monthly living stipend; apply on both the HEC portal and the CSC portal by the deadline.",
+      "found_at": "2026-12-03T02:17:15.375Z"
+    },
     {
       "id": 94,
       "title": "Erasmus Mundus REM PLUS 2 — Renewable Energy in the Marine Environment 2027-29",
@@ -736,39 +769,6 @@
       "link": "https://erasmusscholarship.com/rem-erasmus-mundus/",
       "summary": "Fully funded two-year Erasmus Mundus joint master's in renewable energy in the marine environment across Bilbao, Cork, Nantes and Turin, with applications normally closing before 15 March for September entry.",
       "found_at": "2026-11-15T02:18:35.819Z"
-    },
-    {
-      "id": 37,
-      "title": "Clarendon Scholarship 2027-28 — University of Oxford",
-      "provider": "Clarendon Fund / University of Oxford",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://opportunitycornors.com/clarendon-scholarship-2027-28-oxford-uk/",
-      "summary": "Oxford's flagship award covering full course fees plus a living grant, with automatic consideration when you apply for an Oxford master's by your course's December 2026 or January 2027 deadline.",
-      "found_at": "2026-11-15T02:18:35.796Z"
-    },
-    {
-      "id": 36,
-      "title": "Erasmus Mundus SMACCs — Smart Cities and Communities 2027-2029",
-      "provider": "University of Mons / Erasmus+",
-      "country": "Belgium, Greece, Spain, Finland",
-      "type": "Masters",
-      "deadline": "2027-02-01",
-      "link": "https://scholarships.af/opportunity/erasmus-mundus-joint-master-scholarships-in-smaccs/",
-      "summary": "Fully funded two-year Erasmus Mundus joint master's in smart cities and communities covering energy, transport, buildings, urban planning and ICT, with the EU-funded scholarship deadline for the 2027-2029 intake on 1 February 2027.",
-      "found_at": "2026-11-15T02:18:35.775Z"
-    },
-    {
-      "id": 35,
-      "title": "Erasmus Mundus E-PiCo+ — Electric Vehicle Propulsion and Control 2027-2029",
-      "provider": "Centrale Nantes / Erasmus+",
-      "country": "France, Germany, Italy, Romania",
-      "type": "Masters",
-      "deadline": "2027-01-31",
-      "link": "https://scholarships.af/opportunity/erasmus-mundus-joint-master-degree-scholarship-in-e-pico/?sector_cat=engineering",
-      "summary": "Fully funded two-year Erasmus Mundus joint master's in electric vehicle propulsion and control, with a monthly stipend of €1,400 for up to 24 months across Centrale Nantes, L'Aquila, Kiel and Bucharest.",
-      "found_at": "2026-11-15T02:18:35.744Z"
     }
   ],
   "documents": [
