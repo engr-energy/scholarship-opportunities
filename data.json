@@ -1,20 +1,7 @@
 {
-  "last_updated": "2026-12-03",
+  "last_updated": "2026-12-06",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
-    {
-      "id": 7,
-      "title": "Gates Cambridge Scholarship 2027–28",
-      "provider": "Gates Cambridge Trust, University of Cambridge",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "funding": "Fully funded",
-      "status": "Saved",
-      "priority": "Medium",
-      "link": "https://nextdeadlines.com/gates-cambridge-scholarship-2027/",
-      "notes": "A fully funded postgraduate scholarship at the University of Cambridge for citizens of any country outside the UK, with the international-round deadline on 8 December 2026 or 6 January 2027 depending on the course funding deadline."
-    },
     {
       "id": 11,
       "title": "PEC-PG Graduate Exchange Program 2027-28 (Brazil)",
@@ -122,6 +109,39 @@
   ],
   "discoveries": [
     {
+      "id": 101,
+      "title": "DENSYS 2.0 Erasmus Mundus Joint Master in Decentralised Smart Energy Systems 2027–2029",
+      "provider": "Erasmus Mundus",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-01-27",
+      "link": "https://primstudyabroad.com/densys-erasmus-mundus-scholarship-2027/",
+      "summary": "Fully funded Erasmus Mundus Joint Master in decentralised smart energy systems, with applications open until 27 January 2027.",
+      "found_at": "2026-12-06T02:17:03.192Z"
+    },
+    {
+      "id": 100,
+      "title": "UCAS CSC Scholarship 2027 (University of Chinese Academy of Sciences)",
+      "provider": "University of Chinese Academy of Sciences / CSC",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://www.careershelpdesk.com/ucas-csc-scholarship/",
+      "summary": "Fully funded master's and PhD at UCAS under the Chinese Government Scholarship, covering tuition, accommodation, medical insurance and a RMB 3,500/month master's stipend.",
+      "found_at": "2026-12-05T02:17:00.514Z"
+    },
+    {
+      "id": 99,
+      "title": "CSC Scholarship (Master's) 2027 via HEC Pakistan",
+      "provider": "China Scholarship Council / HEC Pakistan",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-01-05",
+      "link": "https://propakistani.pk/edunation/scholarships/csc-scholarship-masters/",
+      "summary": "Fully funded master's in China for Pakistani students (21 master's seats for 2027-28) covering tuition, accommodation, a monthly stipend and medical insurance; apply through both the HEC and CSC portals.",
+      "found_at": "2026-12-05T02:17:00.416Z"
+    },
+    {
       "id": 97,
       "title": "Fulbright Degree Program Pakistan (USEFP) — 2028 round",
       "provider": "USEFP / U.S. Government",
@@ -142,17 +162,6 @@
       "link": "https://internationalscholarships.dhet.gov.za/index.php/scholarships/undergraduate-scholarships/387-erasmus-mundus-erasmus-mundus-joint-master-in-renewable-energy-and-sustainable-construction-resco-2027-2029-intake",
       "summary": "Two-year Erasmus Mundus Joint Master combining renewable energy technologies and sustainable building design, with full tuition coverage and a €1,400/month scholarship for 24 months; applications open now with a February 2027 deadline (exact day not yet published).",
       "found_at": "2026-12-03T02:17:15.425Z"
-    },
-    {
-      "id": 95,
-      "title": "Chinese Government Scholarship (CSC) Type-A 2027-28 via HEC",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://engineeralerts.com/international-scholarships/chinese-government-scholarship/",
-      "summary": "Fully funded master's in China for Pakistani nationals (21 master's seats in Pakistan's 61-seat quota), covering tuition, accommodation, medical insurance and a monthly living stipend; apply on both the HEC portal and the CSC portal by the deadline.",
-      "found_at": "2026-12-03T02:17:15.375Z"
     },
     {
       "id": 94,
@@ -188,17 +197,6 @@
       "found_at": "2026-12-01T02:17:36.039Z"
     },
     {
-      "id": 91,
-      "title": "Gates Cambridge Scholarship 2027/28 — Fully Funded Master's at Cambridge",
-      "provider": "Gates Cambridge Trust",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://myedegree.com/guides/how-to-apply-gates-cambridge-2027/",
-      "summary": "A full-cost scholarship for a postgraduate degree at the University of Cambridge, open to citizens of any country outside the UK, applied for inside the Cambridge course application with the international round closing 8 December 2026 or 6 January 2027 depending on the course.",
-      "found_at": "2026-12-01T02:17:36.012Z"
-    },
-    {
       "id": 90,
       "title": "Chinese Government Scholarship (CSC Type B) 2027 — Zhejiang University",
       "provider": "Zhejiang University / China Scholarship Council",
@@ -219,17 +217,6 @@
       "link": "https://academiamag.com/scholarships/hungary-scholarship-for-pakistani-students-2027/",
       "summary": "Fully funded master's in Hungary covering tuition, housing support, healthcare and a monthly stipend; requires both the Hungarian portal application and HEC sending-partner nomination.",
       "found_at": "2026-11-30T02:17:37.893Z"
-    },
-    {
-      "id": 88,
-      "title": "Commonwealth Shared Scholarships 2027/28 — UK Master's",
-      "provider": "Commonwealth Scholarship Commission (UK)",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://engineeralerts.com/international-scholarships/commonwealth-shared-scholarships/",
-      "summary": "Fully funded one-year UK master's for Pakistani students, covering full tuition, return airfare and a monthly stipend of £1,712 (£2,000 in London).",
-      "found_at": "2026-11-30T02:17:37.827Z"
     },
     {
       "id": 87,
@@ -285,17 +272,6 @@
       "link": "https://riseupall.org/internships-careers/cern-summer-student-programme-2027/",
       "summary": "Paid 8–13 week summer research placement in Geneva for bachelor's/master's physics, engineering and computing students, paying CHF 94 per day plus travel help and health insurance.",
       "found_at": "2026-11-29T02:17:52.766Z"
-    },
-    {
-      "id": 82,
-      "title": "Chinese Government Scholarship (CSC) 2027/28 — Pakistan via HEC",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://wsscholar4u.com/scholarships-in-china-for-international-students/",
-      "summary": "Fully funded master's in China covering tuition, on-campus housing, medical insurance and a CNY 3,000 monthly stipend, with the Pakistan HEC route closing 5 January 2027.",
-      "found_at": "2026-11-29T02:17:52.723Z"
     },
     {
       "id": 81,
@@ -419,28 +395,6 @@
       "found_at": "2026-11-26T02:18:09.389Z"
     },
     {
-      "id": 70,
-      "title": "Commonwealth Shared Scholarships 2027/28 (UK)",
-      "provider": "Commonwealth Scholarship Commission in the UK",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/?fbclid=IwY2xjawVekGNleHRuA2FlbQIxMABwZG9mBWJyaWQRMUVSZlZXUmtaMnJtdUgzVnlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfCuhYhDJF1vQSgehWkm3w9A5IdZlwNW4CaiV3QEOalDAEhwzrNaf7DWxsRMM_aem_VZueilkBHT5tmqbYuylz1w",
-      "summary": "Jointly funded one-year master's scholarships for students from eligible Commonwealth countries including Pakistan, covering full tuition, a return flight and a monthly stipend.",
-      "found_at": "2026-11-26T02:18:09.324Z"
-    },
-    {
-      "id": 69,
-      "title": "Chinese Government Scholarship (CSC) 2027-28 via HEC Pakistan — Type-A",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://www.resultonline.pk/news/chinese-government-scholarship-programme-2027-28-announced-for-bachelors-masters-and-phd-47827.htm",
-      "summary": "Fully funded master's in China for Pakistani students, covering tuition, a living allowance, health insurance and travel, with 21 master's seats allocated for 2027-28.",
-      "found_at": "2026-11-25T02:17:25.496Z"
-    },
-    {
       "id": 68,
       "title": "RESCO Erasmus Mundus Joint Master in Renewable Energy and Sustainable Construction 2027–29",
       "provider": "Erasmus Mundus (INSA Rouen Normandie consortium)",
@@ -496,17 +450,6 @@
       "found_at": "2026-11-23T02:17:48.703Z"
     },
     {
-      "id": 63,
-      "title": "Gates Cambridge Scholarship 2027-28 — Master's / PhD at Cambridge",
-      "provider": "Gates Cambridge Trust",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://www.scholarhunter.com/gates-cambridge-scholarship/2026/",
-      "summary": "Fully funded Gates Cambridge Scholarship covering the full cost of an eligible one-year master's or PhD at the University of Cambridge, with international deadlines of 8 December 2026 or 6 January 2027 depending on the course.",
-      "found_at": "2026-11-23T02:17:48.662Z"
-    },
-    {
       "id": 61,
       "title": "CERN Summer Student Programme 2027",
       "provider": "CERN",
@@ -516,17 +459,6 @@
       "link": "https://www.impactpool.org/jobs/1246048",
       "summary": "Paid 8-13 week summer research placement in Geneva for bachelor's/master's students in physics, engineering, computing or maths, paying CHF 94 per day plus travel and accommodation help.",
       "found_at": "2026-11-22T02:17:21.096Z"
-    },
-    {
-      "id": 60,
-      "title": "Gates Cambridge Scholarship 2027",
-      "provider": "Gates Cambridge Trust",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://www.opportunitynest.org/guides/gates-cambridge-scholarship/",
-      "summary": "Full-cost postgraduate award at the University of Cambridge for non-UK citizens, covering fees, a maintenance allowance, travel and visa/health costs; the international deadline is 8 December 2026 or 6 January 2027 depending on the course, so no single deadline is given.",
-      "found_at": "2026-11-22T02:17:21.057Z"
     },
     {
       "id": 59,
@@ -584,39 +516,6 @@
       "found_at": "2026-11-21T02:17:09.606Z"
     },
     {
-      "id": 54,
-      "title": "Chinese Government Scholarship (CSC) Type A via HEC 2027-28 — Master's",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://propakistani.pk/edunation/guides/how-to-study-in-china-with-the-csc-scholarship-masters-2027/",
-      "summary": "Fully funded master's in China (61 seats for Pakistan, including 21 master's) covering tuition, living allowance, health insurance and travel, applied for through both the HEC and CSC portals.",
-      "found_at": "2026-11-21T02:17:09.576Z"
-    },
-    {
-      "id": 53,
-      "title": "Gates Cambridge Scholarship 2027/28 — Full-Cost Postgraduate Award",
-      "provider": "Gates Cambridge Trust, University of Cambridge",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://propakistani.pk/2026/09/15/fully-funded-gates-cambridge-scholarship-2027-for-masters-and-phd-in-the-uk-is-now-open/",
-      "summary": "Full-cost scholarship covering tuition, maintenance, travel, visa and health surcharge for eligible one-year master's (and PhD) courses at Cambridge, with the international deadline 8 December 2026 or 6 January 2027 depending on the course.",
-      "found_at": "2026-11-21T02:17:09.555Z"
-    },
-    {
-      "id": 52,
-      "title": "Commonwealth Shared Scholarships 2027/28 — Fully Funded UK Master's",
-      "provider": "Commonwealth Scholarship Commission (UK)",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships-applications/",
-      "summary": "Fully funded full-time master's in the UK for Pakistani citizens, covering tuition, return airfare and a monthly living allowance, for approved courses starting September/October 2027.",
-      "found_at": "2026-11-21T02:17:09.512Z"
-    },
-    {
       "id": 51,
       "title": "Australia Awards Scholarship 2028 — Pakistan",
       "provider": "Australian Government (DFAT)",
@@ -661,17 +560,6 @@
       "found_at": "2026-11-19T02:17:23.544Z"
     },
     {
-      "id": 47,
-      "title": "Chinese Government Scholarship (CSC) Type A via HEC Pakistan 2027-28",
-      "provider": "China Scholarship Council / HEC Pakistan",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://www.eduvision.edu.pk/scholarships/hec-chinese-government-scholarship-csc-scholar-638",
-      "summary": "Fully funded CSC master's study in China via HEC nomination (21 master's seats), covering full tuition, free university accommodation, medical insurance and a monthly stipend.",
-      "found_at": "2026-11-19T02:17:23.490Z"
-    },
-    {
       "id": 46,
       "title": "KAIST Fall 2027 Graduate Admission — KAIST Scholarship (RA-funded MS)",
       "provider": "KAIST",
@@ -694,17 +582,6 @@
       "found_at": "2026-11-18T02:18:59.300Z"
     },
     {
-      "id": 44,
-      "title": "Chinese Government Scholarship (CSC) Type A via HEC Pakistan 2027/28",
-      "provider": "HEC Pakistan / China Scholarship Council",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-01-05",
-      "link": "https://www.wiseadmit.io/blogs/csc-scholarship",
-      "summary": "Fully funded Chinese Government Scholarship for master's study in China via HEC's Type A route (agency 5861), covering tuition, accommodation and a monthly stipend.",
-      "found_at": "2026-11-18T02:18:59.275Z"
-    },
-    {
       "id": 43,
       "title": "EU-CORE Erasmus Mundus — European Master on Control of Renewable Energy Systems 2027",
       "provider": "Centrale Nantes / Erasmus Mundus",
@@ -725,50 +602,6 @@
       "link": "https://newscholarship2023.blogspot.com/2026/10/scholarships-for-pakistani-students.html",
       "summary": "Fully funded master's covering tuition, stipend, airfare and one year of Korean language training; the 2027 graduate guidelines are not yet published and the round is expected to open in February-March 2027.",
       "found_at": "2026-11-17T02:18:17.292Z"
-    },
-    {
-      "id": 41,
-      "title": "GrEnFIn Erasmus Mundus Joint Master in Greening Energy Market and Finance 2027-2029",
-      "provider": "Erasmus Mundus / University of Bologna",
-      "country": "Italy / Germany / France",
-      "type": "Masters",
-      "deadline": "2027-01-07",
-      "link": "https://www.drbilal.com/scholarships/master/erasmus-mundus-grenfin-energy-climate-finance-2027",
-      "summary": "€1,400/month plus participation costs for a two-year master's in energy markets and climate finance across Bologna, Munich and Paris, with a Renewable Technologies track.",
-      "found_at": "2026-11-17T02:18:17.261Z"
-    },
-    {
-      "id": 40,
-      "title": "DENSYS 2.0 Erasmus Mundus Joint Master in Decentralised Smart Energy Systems 2027-2029",
-      "provider": "Erasmus Mundus / Université de Lorraine",
-      "country": "France / Europe",
-      "type": "Masters",
-      "deadline": "2027-01-27",
-      "link": "https://www.drbilal.com/scholarships/master/erasmus-mundus-densys-smart-energy-masters-2027",
-      "summary": "€1,400/month for 24 months plus participation costs for a two-year master's in decentralised smart energy systems, storage, hydrogen and smart grids across France, Sweden, Italy or Spain.",
-      "found_at": "2026-11-17T02:18:17.025Z"
-    },
-    {
-      "id": 39,
-      "title": "DENSYS 2.0 Erasmus Mundus Joint Master — Decentralised Smart Energy Systems 2027–2029",
-      "provider": "Erasmus Mundus / Université de Lorraine",
-      "country": "France / Europe",
-      "type": "Masters",
-      "deadline": "2027-01-27",
-      "link": "https://www.careershelpdesk.com/densys-erasmus-mundus-scholarship/",
-      "summary": "Fully funded two-year Erasmus Mundus master's in decentralised smart energy systems covering participation costs plus €1,400 per month for 24 months.",
-      "found_at": "2026-11-16T02:18:13.577Z"
-    },
-    {
-      "id": 38,
-      "title": "Erasmus Mundus REM PLUS 2 — Renewable Energy in the Marine Environment 2027-2029",
-      "provider": "University of the Basque Country / Erasmus+",
-      "country": "Spain, Ireland, France, Italy",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://erasmusscholarship.com/rem-erasmus-mundus/",
-      "summary": "Fully funded two-year Erasmus Mundus joint master's in renewable energy in the marine environment across Bilbao, Cork, Nantes and Turin, with applications normally closing before 15 March for September entry.",
-      "found_at": "2026-11-15T02:18:35.819Z"
     }
   ],
   "documents": [
