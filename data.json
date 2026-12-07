@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-06",
+  "last_updated": "2026-12-07",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,50 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 105,
+      "title": "Fulbright Degree Program via USEFP — Fully Funded Master's in the USA (Next Cycle)",
+      "provider": "USEFP / U.S. Government",
+      "country": "United States",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://myedegree.com/guides/fulbright-scholarship-pakistan-2027/",
+      "summary": "Fully funded master's in the USA covering tuition, living costs, airfare, health insurance and books, with the 2027 cycle closed and the next USEFP cycle opening in 2027.",
+      "found_at": "2026-12-07T02:17:24.452Z"
+    },
+    {
+      "id": 104,
+      "title": "CAS-ANSO Scholarship 2027 — Fully Funded Master's at USTC / UCAS in China",
+      "provider": "Chinese Academy of Sciences / ANSO",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://opportunitylab.net/cas-anso-scholarship-2027-china/",
+      "summary": "Fully funded master's at USTC or UCAS covering tuition, application fee, health insurance, travel and a CNY 3,000 monthly stipend, for September 2027 entry.",
+      "found_at": "2026-12-07T02:17:24.389Z"
+    },
+    {
+      "id": 103,
+      "title": "Erasmus Mundus i-MESC 2027-2029 — Master's in Materials for Energy Storage and Conversion",
+      "provider": "Erasmus Mundus / i-MESC Consortium",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-01-26",
+      "link": "https://page5.net/scholarship-detail?id=65",
+      "summary": "Fully funded two-year Erasmus Mundus joint master's in materials for energy storage and conversion, relevant to batteries, electrochemistry and renewable energy systems.",
+      "found_at": "2026-12-07T02:17:24.357Z"
+    },
+    {
+      "id": 102,
+      "title": "Stipendium Hungaricum Scholarship 2027-28 — Fully Funded Master's in Hungary",
+      "provider": "Tempus Public Foundation / HEC Pakistan",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-01-15",
+      "link": "https://gmc.com.pk/scholarships/stipendium-hungaricum-scholarship-2027-28-hungary",
+      "summary": "Fully funded master's in Hungary covering tuition, monthly stipend and accommodation, requiring dual applications on the Hungarian portal and the HEC portal.",
+      "found_at": "2026-12-07T02:17:24.053Z"
+    },
     {
       "id": 101,
       "title": "DENSYS 2.0 Erasmus Mundus Joint Master in Decentralised Smart Energy Systems 2027–2029",
@@ -569,39 +613,6 @@
       "link": "https://korea.campusdown.com/study-in-korea/phd-in-korea-for-international-students-1883",
       "summary": "KAIST's automatic scholarship covers full tuition, health insurance and a monthly stipend plus lab RA pay for about 94% of international graduate students, with the Fall 2027 window running 7 January–5 February 2027.",
       "found_at": "2026-11-18T02:18:59.322Z"
-    },
-    {
-      "id": 45,
-      "title": "CAS-ANSO Scholarship 2027 (UCAS / USTC)",
-      "provider": "ANSO / Chinese Academy of Sciences",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-02-28",
-      "link": "https://daadscholarship.com/anso-fully-funded-scholarship-2027-2028-application-process-began/",
-      "summary": "Fully funded master's or PhD at UCAS or USTC with full tuition, a CNY 3,000/month master's stipend, insurance and an application fee waiver, open since 17 November 2026.",
-      "found_at": "2026-11-18T02:18:59.300Z"
-    },
-    {
-      "id": 43,
-      "title": "EU-CORE Erasmus Mundus — European Master on Control of Renewable Energy Systems 2027",
-      "provider": "Centrale Nantes / Erasmus Mundus",
-      "country": "France",
-      "type": "Masters",
-      "deadline": "2027-01-31",
-      "link": "https://www.ec-nantes.fr:443/study/erasmus-mundus-joint-master-degrees/european-master-on-control-of-renewable-energy-systems-eu-core",
-      "summary": "Two-year joint master's training engineers in advanced control of all main renewable energy systems, with Erasmus+ EMJM and consortium scholarships for the 2027 intake.",
-      "found_at": "2026-11-18T02:18:59.218Z"
-    },
-    {
-      "id": 42,
-      "title": "Global Korea Scholarship (GKS) Graduate 2027",
-      "provider": "NIIED, Republic of Korea",
-      "country": "South Korea",
-      "type": "Masters",
-      "deadline": null,
-      "link": "https://newscholarship2023.blogspot.com/2026/10/scholarships-for-pakistani-students.html",
-      "summary": "Fully funded master's covering tuition, stipend, airfare and one year of Korean language training; the 2027 graduate guidelines are not yet published and the round is expected to open in February-March 2027.",
-      "found_at": "2026-11-17T02:18:17.292Z"
     }
   ],
   "documents": [
@@ -635,7 +646,7 @@
       "title": "Mitacs GRI Professor Matching Guide",
       "file_name": "Mitacs_GRI_Professor_Matching_Guide.pdf",
       "format": "PDF",
-      "description": "12-page guide for the professor-matching stage of your Globalink Research Internship 2027 application."
+      "description": "Your 12-page guide for the professor-matching stage of your Globalink Research Internship 2027 application."
     },
     {
       "id": 5,
@@ -643,7 +654,7 @@
       "title": "CV Projects Completion Guide",
       "file_name": "CV_Projects_Completion_Guide_Muhammad_Ismail.pdf",
       "format": "PDF",
-      "description": "24-page plan to finish the incomplete projects on your CV before Mitacs professors ask about them — Energiscope honesty fix first."
+      "description": "Your 24-page plan to finish the incomplete projects on your CV before Mitacs professors ask about them — Energiscope honesty fix first."
     },
     {
       "id": 6,
@@ -651,7 +662,7 @@
       "title": "Facebook Scholarship Groups — Findings Summary",
       "file_name": "Facebook_Scholarship_Groups_Findings_Muhammad_Ismail.pdf",
       "format": "PDF",
-      "description": "5-page summary of the Pakistan Scholarships League and Scholarship Network findings: what each downloaded file is for and the watch-for-2028 shortlist."
+      "description": "Your 5-page summary of the Pakistan Scholarships League and Scholarship Network findings: what each downloaded file is for and the watch-for-2028 shortlist."
     },
     {
       "id": 7,
