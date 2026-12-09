@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-08",
+  "last_updated": "2026-12-09",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,50 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 116,
+      "title": "DAAD EPOS Scholarship 2027/28 — M.Sc. Agricultural Economics, University of Hohenheim",
+      "provider": "DAAD (EPOS)",
+      "country": "Germany",
+      "type": "Masters",
+      "deadline": "2026-12-15",
+      "link": "https://freetoeurope.com/daad-epos-scholarships-2027-28-fully-funded-study-in-germany-for-working-professionals/",
+      "summary": "Fully funded EPOS master's in Germany paying about €992/month, but it requires at least two years of post-degree professional experience, so a final-year student should check eligibility carefully before applying.",
+      "found_at": "2026-12-09T02:17:05.827Z"
+    },
+    {
+      "id": 115,
+      "title": "Türkiye Burslari Scholarship 2027 — Master's in Türkiye",
+      "provider": "Republic of Türkiye (YTB)",
+      "country": "Türkiye",
+      "type": "Masters",
+      "deadline": "2027-02-20",
+      "link": "https://leapkite.com/opportunities/turkiye-burslari-scholarship/",
+      "summary": "Fully funded master's in Türkiye covering tuition, a 9,500 TL/month stipend, accommodation, health insurance, flights and a one-year Turkish language course, with applications opening 10 January 2027.",
+      "found_at": "2026-12-09T02:17:05.794Z"
+    },
+    {
+      "id": 114,
+      "title": "CAS-ANSO Scholarship 2027 — Master's at USTC or UCAS, China",
+      "provider": "ANSO / Chinese Academy of Sciences",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://www.anso.org.cn/Announcements/202611/t20261117_865081.html",
+      "summary": "Fully funded master's at USTC or UCAS covering tuition, stipend, health insurance and travel support, with applicants allowed to apply to only one of the two universities.",
+      "found_at": "2026-12-09T02:17:05.747Z"
+    },
+    {
+      "id": 113,
+      "title": "Erasmus Mundus EU-CORE — Control of Renewable Energy Systems 2027-29",
+      "provider": "Erasmus Mundus / Centrale Nantes",
+      "country": "France, Croatia & Germany",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://www.meritleaders.com/scholarships/eu-core-erasmus-mundus-joint-master-in-control-of-renewable-energy-systems-2027-29",
+      "summary": "Two-year Erasmus Mundus joint master's in control of renewable energy systems paying a €1,400/month scholarship for 24 months plus tuition coverage.",
+      "found_at": "2026-12-09T02:17:05.663Z"
+    },
     {
       "id": 112,
       "title": "MEXT Scholarship 2028 (Embassy Recommendation) — Fully Funded Master's in Japan",
@@ -1185,7 +1229,7 @@
       "title": "Mitacs GRI Professor Matching Guide",
       "file_name": "Mitacs_GRI_Professor_Matching_Guide.pdf",
       "format": "PDF",
-      "description": "Your 12-page guide for the professor-matching stage of your Globalink Research Internship 2027 application."
+      "description": "12-page guide for the professor-matching stage of your Globalink Research Internship 2027 application."
     },
     {
       "id": 5,
@@ -1193,7 +1237,7 @@
       "title": "CV Projects Completion Guide",
       "file_name": "CV_Projects_Completion_Guide_Muhammad_Ismail.pdf",
       "format": "PDF",
-      "description": "Your 24-page plan to finish the incomplete projects on your CV before Mitacs professors ask about them — Energiscope honesty fix first."
+      "description": "24-page plan to finish the incomplete projects on your CV before Mitacs professors ask about them — Energiscope honesty fix first."
     },
     {
       "id": 6,
@@ -1201,7 +1245,7 @@
       "title": "Facebook Scholarship Groups — Findings Summary",
       "file_name": "Facebook_Scholarship_Groups_Findings_Muhammad_Ismail.pdf",
       "format": "PDF",
-      "description": "Your 5-page summary of the Pakistan Scholarships League and Scholarship Network findings: what each downloaded file is for and the watch-for-2028 shortlist."
+      "description": "5-page summary of the Pakistan Scholarships League and Scholarship Network findings: what each downloaded file is for and the watch-for-2028 shortlist."
     },
     {
       "id": 7,
