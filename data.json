@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-10",
+  "last_updated": "2026-12-11",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,72 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 123,
+      "title": "Australia Awards Scholarship Pakistan — 2028 intake",
+      "provider": "Australian Government / DFAT",
+      "country": "Australia",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://abroadmate.me/guides/australia-awards-scholarship-2027-pakistan-guide",
+      "summary": "Fully funded Australian government master's scholarship for Pakistani students covering tuition, return airfare, living allowance and health cover, with the 2028 intake expected to open in early 2027.",
+      "found_at": "2026-12-11T02:17:27.548Z"
+    },
+    {
+      "id": 122,
+      "title": "Fulbright Degree Program Pakistan (USEFP) — 2028 cycle",
+      "provider": "USEFP / US Government",
+      "country": "United States",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://abroadmate.me/guides/fulbright-scholarship-2027-pakistan",
+      "summary": "Fully funded US master's scholarship for Pakistani students covering tuition, textbooks, airfare, a living stipend and health insurance, with the next cycle expected to open in February 2027.",
+      "found_at": "2026-12-11T02:17:27.523Z"
+    },
+    {
+      "id": 121,
+      "title": "Sichuan University Chinese Government Scholarship (CSC Type B) 2027",
+      "provider": "China Scholarship Council / Sichuan University",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2026-12-15",
+      "link": "https://opportunitylab.net/sichuan-university-chinese-government-scholarship-2027/",
+      "summary": "Fully funded CSC Type B master's scholarship at Sichuan University covering tuition, accommodation, a monthly living allowance and comprehensive medical insurance.",
+      "found_at": "2026-12-11T02:17:27.499Z"
+    },
+    {
+      "id": 120,
+      "title": "USTB Chinese Government Scholarship (CSC Type B) 2027",
+      "provider": "China Scholarship Council / University of Science and Technology Beijing",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-03-10",
+      "link": "https://www.successtonicsblog.com/2026/11/apply-now-2027-ustb-chinese-government-scholarship-fully-funded",
+      "summary": "Fully funded CSC Type B master's scholarship at USTB covering tuition, accommodation, medical insurance and a CNY 3,000 monthly stipend.",
+      "found_at": "2026-12-11T02:17:27.464Z"
+    },
+    {
+      "id": 119,
+      "title": "Stipendium Hungaricum Scholarship 2027-28",
+      "provider": "Government of Hungary / Tempus Public Foundation, via HEC Pakistan",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-01-15",
+      "link": "https://tytoabroad.com/scholarships/stipendium-hungaricum",
+      "summary": "Fully funded Hungarian government scholarship for master's study in Hungary covering tuition, a monthly stipend, housing support and medical insurance.",
+      "found_at": "2026-12-11T02:17:27.439Z"
+    },
+    {
+      "id": 118,
+      "title": "GrEnFIn Erasmus Mundus Scholarship 2027 — Greening Energy Market and Finance",
+      "provider": "Erasmus Mundus / University of Bologna, LMU Munich, Université Paris-Dauphine",
+      "country": "Italy / Germany / France",
+      "type": "Masters",
+      "deadline": "2027-01-07",
+      "link": "https://potenue.com/2026/12/04/grenfin-erasmus-mundus-scholarship-2027/",
+      "summary": "Fully funded two-year Erasmus Mundus Joint Master in energy markets, green finance and renewable technologies, paying EUR 1,400 per month with tuition covered.",
+      "found_at": "2026-12-11T02:17:27.389Z"
+    },
     {
       "id": 117,
       "title": "RESCO Erasmus Mundus Scholarship 2027–2029 — Renewable Energy and Sustainable Construction",
