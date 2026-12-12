@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11",
+  "last_updated": "2026-12-12",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,50 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 127,
+      "title": "Clarendon Scholarship 2027-28, University of Oxford",
+      "provider": "Clarendon Fund, University of Oxford",
+      "country": "United Kingdom",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://www.scholarhunter.com/clarendon-scholarships-oxford/2026/",
+      "summary": "Fully funded Oxford master's covering full course fees plus a living grant, with automatic consideration when applying by the course's December 2026 or January 2027 funding deadline.",
+      "found_at": "2026-12-12T02:16:48.809Z"
+    },
+    {
+      "id": 126,
+      "title": "Stipendium Hungaricum Scholarship 2027-28 via HEC",
+      "provider": "Government of Hungary / Tempus Public Foundation / HEC",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-01-15",
+      "link": "https://pakembassytashkent.org.pk/hec-hungary-scholarship/",
+      "summary": "Fully funded Hungarian government master's covering tuition, monthly stipend, accommodation support and medical insurance for September 2027 entry, applying on both Tempus and HEC portals.",
+      "found_at": "2026-12-12T02:16:48.778Z"
+    },
+    {
+      "id": 125,
+      "title": "CAS-ANSO Scholarship 2027 at UCAS/USTC",
+      "provider": "Chinese Academy of Sciences / ANSO",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://ihep.cas.cn/edu/zs/interstu/202611/t20261124_8313420.html",
+      "summary": "Fully funded master's at UCAS, USTC or CAS institutes with tuition waiver and CNY 3,000/month stipend for up to 36 months.",
+      "found_at": "2026-12-12T02:16:48.748Z"
+    },
+    {
+      "id": 124,
+      "title": "Chinese Government Scholarship (CSC Type A via HEC) 2027-28",
+      "provider": "China Scholarship Council / HEC Pakistan",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-01-05",
+      "link": "https://educationinkarachi.net/hec-chinese-government-scholarship-2027-28/",
+      "summary": "Fully funded master's in China covering tuition, accommodation, monthly stipend and health insurance, with 21 master's seats for Pakistan in 2027-28.",
+      "found_at": "2026-12-12T02:16:48.667Z"
+    },
     {
       "id": 123,
       "title": "Australia Awards Scholarship Pakistan — 2028 intake",
