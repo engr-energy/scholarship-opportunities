@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,83 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 139,
+      "title": "Marquette University Fully Funded MS/PhD Research Assistantships — AI and Remote Sensing for Water Resources Fall 2027",
+      "provider": "Marquette University, Department of Civil, Construction and Environmental Engineering",
+      "country": "United States",
+      "type": "Research Assistantship",
+      "deadline": null,
+      "link": "https://www.egu.eu/jobs/8881/",
+      "summary": "Two fully funded graduate research assistantships for MS and/or PhD students starting Summer or Fall 2027 in remote sensing, AI and water-resources infrastructure, open until filled.",
+      "found_at": "2026-12-14T02:17:09.834Z"
+    },
+    {
+      "id": 138,
+      "title": "SUSTech International Postgraduate Scholarships 2027 — CGS and First-Grade Round 1",
+      "provider": "Southern University of Science and Technology / China Scholarship Council",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-14",
+      "link": "https://cse.sustech.edu.cn/en/notices/3796.html",
+      "summary": "English-taught master's funding through the Chinese Government Scholarship or SUSTech First-Grade Scholarship, covering tuition and accommodation with a monthly living or research allowance.",
+      "found_at": "2026-12-14T02:17:09.822Z"
+    },
+    {
+      "id": 137,
+      "title": "ME3-4S Erasmus Mundus Scholarship 2027 — Environment and Energy Engineering",
+      "provider": "Erasmus Mundus / ME3-4S consortium",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-01-24",
+      "link": "https://www.ilmdoor.com/opportunities/me3-4s-erasmus-mundus-scholarships-2027/",
+      "summary": "Erasmus Mundus master's in environment and energy engineering for September 2027 with a EUR 1,400 monthly allowance towards travel and living costs.",
+      "found_at": "2026-12-14T02:17:09.804Z"
+    },
+    {
+      "id": 136,
+      "title": "Erasmus Mundus REM+ Scholarship 2027 — Renewable Energy in the Marine Environment",
+      "provider": "Erasmus Mundus / REM PLUS 2 consortium",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-03-15",
+      "link": "https://dares2dream.com/opportunities/erasmus-mundus-rem-plus-scholarship-marine-renewable-energy",
+      "summary": "Two-year Erasmus Mundus master's in marine renewable energy across three European countries for 2027-2029, requiring a Step 1 eligibility check by 29 January 2027 before the 15 March 2027 scholarship application.",
+      "found_at": "2026-12-14T02:17:09.777Z"
+    },
+    {
+      "id": 135,
+      "title": "Hohai University CSC Scholarship 2027 — Hydraulic and Hydro-Power Engineering Master's",
+      "provider": "China Scholarship Council / Hohai University",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-19",
+      "link": "https://gradualin.com/hohai-university-csc-scholarship-2027/",
+      "summary": "Fully funded CSC Type B English-taught master's covering tuition, on-campus accommodation, a living allowance and medical insurance, including Hydraulic and Hydro-Power Engineering.",
+      "found_at": "2026-12-14T02:17:09.756Z"
+    },
+    {
+      "id": 134,
+      "title": "HBKU College of Science and Engineering Master's Scholarships Fall 2027 — Sustainable Energy",
+      "provider": "Hamad Bin Khalifa University, Qatar Foundation",
+      "country": "Qatar",
+      "type": "Masters",
+      "deadline": "2027-02-01",
+      "link": "https://www.meritleaders.com/scholarships/hbku-college-of-science-and-engineering-master-s-scholarships-fall-2027-sustainable-energy-sustainable-environment-and-other-ms-programmes",
+      "summary": "Merit scholarship for international master's students including Sustainable Energy, offering a tuition waiver plus QAR 7,000 per month for 21 months in return for 10 hours per week as a research assistant.",
+      "found_at": "2026-12-14T02:17:09.739Z"
+    },
+    {
+      "id": 133,
+      "title": "Nagoya University Forefront MEXT Scholarship 2027 — Master's in Civil and Environmental Engineering",
+      "provider": "Japanese Government (MEXT) / Nagoya University and Gifu University",
+      "country": "Japan",
+      "type": "Masters",
+      "deadline": "2026-12-28",
+      "link": "https://babsreporting.com/nagoya-university-mext-scholarship-2027/",
+      "summary": "Fully funded English-taught master's for October 2027 covering admission and tuition, about JPY 144,000 per month and return airfare, with scanned documents due 28 December 2026 and originals by 6 January 2027.",
+      "found_at": "2026-12-14T02:17:09.706Z"
+    },
     {
       "id": 132,
       "title": "Fulbright Degree Program via USEFP Pakistan (next cycle, expected early 2027)",
