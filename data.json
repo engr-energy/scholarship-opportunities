@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14",
+  "last_updated": "2026-12-15",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,83 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 146,
+      "title": "Fulbright Degree Program via USEFP - Next Round for 2028 Entry",
+      "provider": "United States Educational Foundation in Pakistan (USEFP)",
+      "country": "United States",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://www.khokharconsultants.com/scholarships/fulbright-scholarship",
+      "summary": "Fully funded master's study in the United States for Pakistani students, with the 2028 round not yet announced as of December 2026 after the 2027 round closed on 1 April 2026.",
+      "found_at": "2026-12-15T02:16:58.538Z"
+    },
+    {
+      "id": 145,
+      "title": "University of Tokyo UTSIP Summer Internship 2027",
+      "provider": "University of Tokyo Graduate School of Frontier Sciences",
+      "country": "Japan",
+      "type": "Research Internship",
+      "deadline": "2027-01-13",
+      "link": "https://opportunitiesradar.com/university-of-tokyo-utsip-summer-internship-2027/",
+      "summary": "Fully funded 47-day summer research internship including Advanced Energy, providing a JPY 130,000 scholarship and accommodation for undergraduate students from outside Japan.",
+      "found_at": "2026-12-15T02:16:58.511Z"
+    },
+    {
+      "id": 144,
+      "title": "Global Korea Scholarship Graduate (GKS-G) 2027",
+      "provider": "National Institute for International Education (NIIED)",
+      "country": "South Korea",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://www.khokharconsultants.com/scholarships/global-korea-scholarship",
+      "summary": "Fully funded Korean government master's scholarship whose 2027 graduate round had not yet been announced as of December 2026, with both tracks expected to be announced in February 2027.",
+      "found_at": "2026-12-15T02:16:58.481Z"
+    },
+    {
+      "id": 143,
+      "title": "KAIST Scholarship for International Graduate Students, Fall 2027 Entry",
+      "provider": "Korea Advanced Institute of Science and Technology (KAIST)",
+      "country": "South Korea",
+      "type": "Masters",
+      "deadline": "2027-02-05",
+      "link": "https://www.scholaroutlook.com/scholarships/kaist-scholarship-for-international-graduate-students-fall-2027-entry?back=level%255B0%255D%3Dmaster&lang=en",
+      "summary": "KAIST Scholarship covering full tuition, monthly stipend and national health insurance for international master's students admitted for Fall 2027, with applications open 7 January to 5 February 2027.",
+      "found_at": "2026-12-15T02:16:58.461Z"
+    },
+    {
+      "id": 142,
+      "title": "CAS-ANSO Scholarship 2027 for Master's at UCAS or USTC",
+      "provider": "Alliance of International Science Organizations (ANSO) / CAS",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://jiayouchina.com/en/guides/anso-scholarship-china",
+      "summary": "Fully funded master's study at UCAS or USTC in China for 100-200 master's students per year, with applicant and referee submissions due by the deadline.",
+      "found_at": "2026-12-15T02:16:58.443Z"
+    },
+    {
+      "id": 141,
+      "title": "SMACCs Erasmus Mundus MSc in Smart Cities and Communities 2027-2029",
+      "provider": "Erasmus Mundus / SMACCs consortium",
+      "country": "Belgium, Greece, Spain, Finland",
+      "type": "Masters",
+      "deadline": "2027-02-01",
+      "link": "https://47fellows.com/scholarships/erasmus-mundus-smaccs",
+      "summary": "Erasmus Mundus scholarship of €1,400 per month for the full programme with tuition and participation costs covered for smart energy systems and energy-efficient buildings tracks.",
+      "found_at": "2026-12-15T02:16:58.424Z"
+    },
+    {
+      "id": 140,
+      "title": "REM PLUS 2 Erasmus Mundus Joint Master in Renewable Energy in the Marine Environment 2027-29",
+      "provider": "Erasmus Mundus / École Centrale de Nantes consortium",
+      "country": "Europe (multi-country)",
+      "type": "Masters",
+      "deadline": "2027-01-29",
+      "link": "https://www.meritleaders.org/scholarships/rem-plus-2-erasmus-mundus-joint-master-2027-29-renewable-energy-in-the-marine-environment",
+      "summary": "Erasmus Mundus scholarships covering tuition, living costs and travel for a joint master's in marine renewable energy, with Step 1 eligibility documents due by the deadline.",
+      "found_at": "2026-12-15T02:16:58.387Z"
+    },
     {
       "id": 139,
       "title": "Marquette University Fully Funded MS/PhD Research Assistantships — AI and Remote Sensing for Water Resources Fall 2027",
