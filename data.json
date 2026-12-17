@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16",
+  "last_updated": "2026-12-17",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,17 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 147,
+      "title": "CSC Chinese Government Scholarship 2027 Type B (Chinese University Program)",
+      "provider": "China Scholarship Council via designated Chinese universities",
+      "country": "China",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://www.khokharconsultants.com/scholarships/chinese-government-scholarship",
+      "summary": "Fully funded master's via individual university Type B calls for Sep 2027, each university setting its own deadline between Dec 2026 and Apr 2027.",
+      "found_at": "2026-12-17T02:17:01.290Z"
+    },
     {
       "id": 146,
       "title": "Fulbright Degree Program via USEFP - Next Round for 2028 Entry",
