@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-18",
+  "last_updated": "2026-12-20",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,127 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 163,
+      "title": "CAS-ANSO Scholarship 2027 - Master's at USTC/UCAS/CAS institutes",
+      "provider": "Chinese Academy of Sciences (CAS) and Alliance of International Science Organizations (ANSO)",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "http://english.imde.cas.cn/education/efs/202612/t20261203_1228493.html",
+      "summary": "Master's awardees receive a tuition waiver, CNY 3,000/month stipend for up to 36 months, health insurance, an application fee waiver and one international travel allowance to China.",
+      "found_at": "2026-12-20T02:17:48.165Z"
+    },
+    {
+      "id": 162,
+      "title": "VISTEC Scholarship 2027 - MSc in Energy Science and Engineering",
+      "provider": "Vidyasirimedhi Institute of Science and Technology (VISTEC)",
+      "country": "Thailand",
+      "type": "Masters",
+      "deadline": "2027-02-15",
+      "link": "https://gradualin.com/vistec-scholarship-2027-fully-funded-msc-phd-thailand/",
+      "summary": "Every student admitted to VISTEC's English-taught MSc programmes, including Energy Science and Engineering, receives a full scholarship worth up to THB 5 million.",
+      "found_at": "2026-12-20T02:17:48.153Z"
+    },
+    {
+      "id": 161,
+      "title": "EU-CORE Erasmus Mundus Master on Control of Renewable Energy Systems 2027",
+      "provider": "EU-CORE consortium: Centrale Nantes, BTU Cottbus-Senftenberg and University of Zagreb (Erasmus Mundus)",
+      "country": "France, Germany and Croatia",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://degreestep.com/routes/eu-core-erasmus-mundus-renewable-energy-control/",
+      "summary": "Erasmus Mundus scholarships cover tuition, living expenses and travel for this two-year English-taught master in control of renewable energy systems.",
+      "found_at": "2026-12-20T02:17:48.137Z"
+    },
+    {
+      "id": 160,
+      "title": "i-MESC Erasmus Mundus Joint Master 2027-2029 - Materials for Energy Storage and Conversion",
+      "provider": "i-MESC consortium (Erasmus Mundus)",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-01-26",
+      "link": "https://opportunitylab.net/i-mesc-erasmus-mundus-energy-storage-materials-scholarship-2027-2029/",
+      "summary": "Erasmus Mundus scholarship holders in this batteries, fuel cells and energy materials master receive a full fee waiver plus EUR 1,400/month for 24 months.",
+      "found_at": "2026-12-20T02:17:48.124Z"
+    },
+    {
+      "id": 159,
+      "title": "KAUST Fellowship Fall 2027 (MS)",
+      "provider": "King Abdullah University of Science and Technology (KAUST)",
+      "country": "Saudi Arabia",
+      "type": "Fellowship",
+      "deadline": "2027-01-03",
+      "link": "https://47fellows.com/library/articles/kaust-fellowship-fall-2027-pakistani-students",
+      "summary": "Every admitted MS student receives full tuition, a USD 20,000/year stipend, housing, health insurance and relocation costs with no application fee.",
+      "found_at": "2026-12-20T02:17:48.097Z"
+    },
+    {
+      "id": 158,
+      "title": "Global Korea Scholarship (GKS) – Graduate Degree Program",
+      "provider": "National Institute for International Education (NIIED), Government of the Republic of Korea",
+      "country": "South Korea",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://www.niied.go.kr/web/niied/contents/niiedEng/eng_gksDegree",
+      "summary": "Fully funded graduate scholarship supporting tuition, monthly living allowance, airfare, settlement support, Korean-language training and insurance, with the 2027 round expected to open in early 2027.",
+      "found_at": "2026-12-19T02:32:40.911Z"
+    },
+    {
+      "id": 157,
+      "title": "Australia Awards Scholarships – Pakistan",
+      "provider": "Australian Government / Australia Awards South Asia & Mongolia",
+      "country": "Australia",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://australiaawardspakistan.org/",
+      "summary": "Fully funded postgraduate scholarship including full tuition fees, return airfares, a contribution to living expenses and medical insurance, reopening in early 2027.",
+      "found_at": "2026-12-19T02:32:40.884Z"
+    },
+    {
+      "id": 156,
+      "title": "Türkiye Scholarships — Master's",
+      "provider": "Presidency for Turks Abroad and Related Communities (YTB), Government of Türkiye",
+      "country": "Türkiye",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://turkiyeburslari.gov.tr/calendar/",
+      "summary": "Fully funded master's covering tuition, accommodation, a monthly stipend, health insurance and return flight tickets, with applications normally received 10 January to 20 February each year.",
+      "found_at": "2026-12-19T02:32:40.860Z"
+    },
+    {
+      "id": 155,
+      "title": "Master in Renewable Energy in the Marine Environment (REM+ 2)",
+      "provider": "Erasmus Mundus Joint Master consortium",
+      "country": "Europe (multi-country)",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://master-remplus2.eu/application-and-selection-timeline/",
+      "summary": "Erasmus Mundus scholarship covering partner-country participation costs of €18,000 and subsistence of up to €33,600 at €1,400 per month for marine renewable energy study.",
+      "found_at": "2026-12-19T02:32:40.840Z"
+    },
+    {
+      "id": 154,
+      "title": "SMACCs Erasmus Mundus Joint Master 2027-2029",
+      "provider": "Erasmus Mundus Joint Master consortium",
+      "country": "Belgium, Greece, Spain and Finland",
+      "type": "Masters",
+      "deadline": "2027-02-01",
+      "link": "https://www.smaccs.eu/admissions/deadlines/",
+      "summary": "Erasmus Mundus scholarship holders pay no tuition and receive €1,400 per month for up to 24 months for travel, visa, installation and subsistence costs.",
+      "found_at": "2026-12-19T02:32:40.824Z"
+    },
+    {
+      "id": 153,
+      "title": "Master EU-CORE – European Master in Dynamics of Renewables-based Power Systems 2027-2029",
+      "provider": "Erasmus Mundus Joint Master consortium coordinated by Centrale Nantes",
+      "country": "France, Germany, Italy and Spain",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://master-eu-core.ec-nantes.fr/admission/students/deadlines",
+      "summary": "Erasmus Mundus scholarship paying €1,400 per month for up to 24 months and covering participation costs including tuition and insurance for a renewables-based power systems master's.",
+      "found_at": "2026-12-19T02:32:40.749Z"
+    },
     {
       "id": 152,
       "title": "China University of Petroleum (Beijing) CSC Scholarship 2027 — Energy Master's",
