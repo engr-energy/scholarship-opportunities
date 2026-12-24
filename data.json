@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-23",
+  "last_updated": "2026-12-24",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,39 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 175,
+      "title": "Queen's University Master's Graduate Assistantship in Northern Groundwater Resources 2027",
+      "provider": "Queen's University Department of Civil Engineering",
+      "country": "Canada",
+      "type": "Research Assistantship",
+      "deadline": "2027-02-01",
+      "link": "https://gmc.com.pk/scholarships/queens-university-masters-assistantship-groundwater-2027",
+      "summary": "Fully funded master's-level graduate research assistantship in northern groundwater resources under climate change for May or September 2027 entry.",
+      "found_at": "2026-12-24T02:17:03.553Z"
+    },
+    {
+      "id": 174,
+      "title": "Australia Awards Scholarships for Pakistani Students - 2028 Intake Reopening",
+      "provider": "Australian Government DFAT / Australia Awards Pakistan",
+      "country": "Australia",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://fundeddegree.com/australia-awards-scholarships-for-pakistani-students/",
+      "summary": "Fully funded master's in Australia for Pakistani citizens covering tuition, flights, living allowance and health cover, with the 2028 intake expected to reopen in early 2027.",
+      "found_at": "2026-12-24T02:17:03.537Z"
+    },
+    {
+      "id": 173,
+      "title": "REM PLUS 2 Erasmus Mundus Joint Master in Renewable Energy in the Marine Environment 2027",
+      "provider": "Erasmus Mundus / REM PLUS 2 consortium",
+      "country": "Spain, Ireland, Italy and France",
+      "type": "Masters",
+      "deadline": "2027-01-29",
+      "link": "https://parwaz.tech/posting/rem-plus-2-erasmus-mundus-scholarship-2027/",
+      "summary": "Fully funded Erasmus Mundus master's in marine renewable energy, with the mandatory eligibility-check step closing 29 January 2027 before the scholarship application stage.",
+      "found_at": "2026-12-24T02:17:03.490Z"
+    },
     {
       "id": 172,
       "title": "UBC Okanagan Funded MASc Research Assistantship — Distributed Solar PV",
