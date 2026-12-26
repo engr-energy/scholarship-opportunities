@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-24",
+  "last_updated": "2026-12-26",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,83 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 182,
+      "title": "Nazarbayev University Abay Kunanbayev Scholarship 2027-2028",
+      "provider": "Nazarbayev University",
+      "country": "Kazakhstan",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://opportunityinside.com/scholarships/nazarbayev-university-abay-scholarship-kazakhstan-2027.html",
+      "summary": "Merit award for top international master's applicants covers tuition, medical insurance and a monthly stipend, with 2027-2028 applications open and closing dates not yet posted.",
+      "found_at": "2026-12-26T02:17:11.582Z"
+    },
+    {
+      "id": 181,
+      "title": "NUS IRIS Research Internship 2027",
+      "provider": "National University of Singapore, College of Design and Engineering",
+      "country": "Singapore",
+      "type": "Research Internship",
+      "deadline": "2027-01-08",
+      "link": "https://engineeralerts.com/internships/nus-iris-internship-singapore/",
+      "summary": "Two-month research internship funds return airfare, a monthly stipend and on-campus accommodation for final-two-years undergraduates and master's students.",
+      "found_at": "2026-12-26T02:17:11.570Z"
+    },
+    {
+      "id": 180,
+      "title": "Türkiye Burslari Scholarship 2027 - Graduate Programmes",
+      "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+      "country": "Türkiye",
+      "type": "Masters",
+      "deadline": "2027-02-20",
+      "link": "https://fundedabroad.com/turkiye-scholarships-2027-the-fully-funded-programme-that-pays-your-tuition-rent-and-flight-ticket-here-is-how-to-actually-win-one/",
+      "summary": "Applications opening 10 January 2027 fund full tuition, university placement, a monthly stipend, accommodation, health insurance, flights and a year of Turkish language instruction.",
+      "found_at": "2026-12-26T02:17:11.557Z"
+    },
+    {
+      "id": 179,
+      "title": "i-MESC Erasmus Mundus Joint Master in Materials for Energy Storage and Conversion 2027-2029",
+      "provider": "Erasmus Mundus / i-MESC consortium",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-01-26",
+      "link": "https://parwaz.tech/posting/i-mesc-erasmus-mundus-scholarship-2027/",
+      "summary": "Erasmus Mundus scholarship holders receive a full fee waiver plus €1,400 per month for 24 months for a master's on batteries, fuel cells and energy-storage materials.",
+      "found_at": "2026-12-26T02:17:11.544Z"
+    },
+    {
+      "id": 178,
+      "title": "EU-CORE Erasmus Mundus Joint Master in Control of Renewable Energy Systems 2027-2029",
+      "provider": "Erasmus Mundus / Centrale Nantes consortium",
+      "country": "France, Croatia and Germany",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://fundedabroad.com/eucore-erasmus-mundus-scholarship/",
+      "summary": "Erasmus Mundus scholarship covers full tuition plus €1,400 per month for 24 months for a renewable-energy control master's across France, Croatia and Germany.",
+      "found_at": "2026-12-26T02:17:11.517Z"
+    },
+    {
+      "id": 177,
+      "title": "Chinese Government Scholarship (CSC) 2027-28 via HEC Pakistan",
+      "provider": "China Scholarship Council via Higher Education Commission (HEC) Pakistan",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-01-05",
+      "link": "https://thescholarmap.com/blog/chinese-government-scholarship-2027-28-hec-pakistan",
+      "summary": "Fully funded CSC award for Pakistani master's students covering tuition, accommodation, a CNY 3,000 monthly stipend and medical insurance.",
+      "found_at": "2026-12-25T02:16:47.114Z"
+    },
+    {
+      "id": 176,
+      "title": "KAUST Fellowship for Fall 2027 MS Admission",
+      "provider": "King Abdullah University of Science and Technology (KAUST)",
+      "country": "Saudi Arabia",
+      "type": "Masters",
+      "deadline": "2027-01-03",
+      "link": "https://fundedabroad.com/kaust-scholarship-2027-masters/",
+      "summary": "KAUST Fellowship covering tuition, a USD 20,000 yearly MS stipend, housing, health insurance and relocation for admitted Fall 2027 master's students.",
+      "found_at": "2026-12-25T02:16:47.076Z"
+    },
     {
       "id": 175,
       "title": "Queen's University Master's Graduate Assistantship in Northern Groundwater Resources 2027",
