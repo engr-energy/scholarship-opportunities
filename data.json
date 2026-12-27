@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-26",
+  "last_updated": "2026-12-27",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,50 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 186,
+      "title": "DAAD EPOS ENREM Master's 2027 TH Köln / UASLP",
+      "provider": "DAAD EPOS / TH Köln",
+      "country": "Germany / Mexico",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://ilmia.pk/daad-epos-enrem-masters-2027-mexico-germany-apply-31-january/",
+      "summary": "DAAD EPOS-funded double-degree master's in Environment and Resources Management with €992/month for graduates plus travel allowance and insurance contributions, applying 2-31 January 2027.",
+      "found_at": "2026-12-27T02:17:04.498Z"
+    },
+    {
+      "id": 185,
+      "title": "MEXT Scholarship 2027 University Recommendation Special Program - Toyohashi University of Technology",
+      "provider": "MEXT / Toyohashi University of Technology",
+      "country": "Japan",
+      "type": "Masters",
+      "deadline": "2027-01-04",
+      "link": "https://www.tut.ac.jp/english/exam/applications/jg-scholarship-special-en.html",
+      "summary": "Japanese Government MEXT university-recommendation special programme for master's study in engineering, with scholarship places allocated through Toyohashi University of Technology.",
+      "found_at": "2026-12-27T02:17:04.474Z"
+    },
+    {
+      "id": 184,
+      "title": "KAUST Fellowship MS Fall 2027",
+      "provider": "King Abdullah University of Science and Technology (KAUST)",
+      "country": "Saudi Arabia",
+      "type": "Masters",
+      "deadline": "2027-01-03",
+      "link": "https://icopedia.org/kaust-scholarship/",
+      "summary": "Admitted MS students receive the KAUST Fellowship covering tuition, a $20,000/year stipend, campus housing, health insurance and travel, with no application fee.",
+      "found_at": "2026-12-27T02:17:04.461Z"
+    },
+    {
+      "id": 183,
+      "title": "Wuhan University CSC Scholarship 2027 Type B Master's and PhD",
+      "provider": "China Scholarship Council / Wuhan University",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-25",
+      "link": "https://schresult.com/news/wuhan-university-csc-scholarship-2027-in-china-fully-funded-masters-and-phd",
+      "summary": "Chinese Government Scholarship Type B for September 2027 master's/PhD entry funding tuition waiver, free accommodation, monthly allowance and medical insurance.",
+      "found_at": "2026-12-27T02:17:04.429Z"
+    },
     {
       "id": 182,
       "title": "Nazarbayev University Abay Kunanbayev Scholarship 2027-2028",
