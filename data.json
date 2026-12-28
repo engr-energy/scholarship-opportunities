@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27",
+  "last_updated": "2026-12-28",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,28 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 188,
+      "title": "Türkiye Burslari Scholarship 2027 — Fully Funded Master's in Turkey",
+      "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+      "country": "Turkey",
+      "type": "Masters",
+      "deadline": "2027-02-20",
+      "link": "https://studyventure.agency/guides/turkiye-burslari-2027-how-to-apply/",
+      "summary": "Fully funded Turkish government scholarship covering tuition, accommodation, health insurance, flights, a year of Turkish language study and a monthly stipend; applications open 10 January 2027.",
+      "found_at": "2026-12-28T02:16:42.613Z"
+    },
+    {
+      "id": 187,
+      "title": "DAAD EPOS Scholarships 2027/28 — January 2027 application windows",
+      "provider": "DAAD (German Academic Exchange Service)",
+      "country": "Germany",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://nanolancers.com/jobs/daad-epos-scholarships-germany-january-2027/",
+      "summary": "EPOS funds approved development-related master's courses in Germany with €992/month, travel allowance and insurance; the ENREM course window runs 2–31 January 2027 (note EPOS generally requires work experience).",
+      "found_at": "2026-12-28T02:16:42.566Z"
+    },
     {
       "id": 186,
       "title": "DAAD EPOS ENREM Master's 2027 TH Köln / UASLP",
