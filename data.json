@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28",
+  "last_updated": "2026-12-29",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,83 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 195,
+      "title": "Chang'an University CSC Type B Scholarship 2027-28 — Engineering Master's First Batch",
+      "provider": "China Scholarship Council / Chang'an University",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://gradualin.com/changan-university-csc-scholarship-2027/",
+      "summary": "The CSC Type B scholarship covers tuition, university accommodation, comprehensive medical insurance and a CNY 3,000 monthly master's allowance for English-taught engineering programmes in the first application batch.",
+      "found_at": "2026-12-29T02:17:25.484Z"
+    },
+    {
+      "id": 194,
+      "title": "Xi'an Jiaotong University CSC High-Level Graduate Scholarship 2027 — Energy and Electrical Master's",
+      "provider": "China Scholarship Council / Xi'an Jiaotong University (agency 10698)",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://opportunitylab.net/xian-jiaotong-university-chinese-government-scholarship-2027/",
+      "summary": "The CSC Type B full scholarship covers tuition, a free university dormitory, a monthly stipend and comprehensive medical insurance for master's and PhD study at an energy and electrical engineering strong university, with a non-refundable RMB 800 application fee noted.",
+      "found_at": "2026-12-29T02:17:25.470Z"
+    },
+    {
+      "id": 193,
+      "title": "Xinjiang University CSC Type B Scholarship 2027 — Power Engineering Master's",
+      "provider": "China Scholarship Council / Xinjiang University (institution 10755)",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-02-22",
+      "link": "https://www.meritleaders.com/scholarships/chinese-government-scholarship-high-level-postgraduate-program-csc-type-b-at-xinjiang-university-2027-engineering-english-and-chinese-taught",
+      "summary": "The fully funded CSC Type B high-level postgraduate programme supports English- and Chinese-taught engineering master's study including power engineering and engineering thermophysics, with a supervisor pre-admission letter required before applying.",
+      "found_at": "2026-12-29T02:17:25.451Z"
+    },
+    {
+      "id": 192,
+      "title": "Fulbright Degree Program Pakistan — Next Round for 2028 Entry via USEFP",
+      "provider": "USEFP / Fulbright Program",
+      "country": "United States",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://freetoeurope.com/fulbright-scholarship-2027-28-for-pakistani-students-what-to-prepare-now/",
+      "summary": "Fulbright fully funds a US master's or PhD including tuition, textbooks, airfare, a living stipend and health insurance, but USEFP had not yet announced the 2028 round or its deadline when checked in December 2026, with past rounds opening in January or February.",
+      "found_at": "2026-12-29T02:17:10.648Z"
+    },
+    {
+      "id": 191,
+      "title": "ISTA PhD Programme 2027 — Salaried Doctoral Positions in Austria",
+      "provider": "Institute of Science and Technology Austria (ISTA)",
+      "country": "Austria",
+      "type": "Fellowship",
+      "deadline": "2027-01-08",
+      "link": "https://opportunitylab.net/ista-phd-programme-2027-austria/",
+      "summary": "PhD students entering with a bachelor's or master's receive a five-year employment contract with a gross salary of €3,053-€3,673 per month at 2026 rates, full social security coverage and no tuition or application fee.",
+      "found_at": "2026-12-29T02:17:10.630Z"
+    },
+    {
+      "id": 190,
+      "title": "Aalto University Science Institute (AScI) International Summer Research Programme 2027",
+      "provider": "Aalto University Science Institute",
+      "country": "Finland",
+      "type": "Research Internship",
+      "deadline": "2027-01-31",
+      "link": "https://www.aalto.fi/en/aalto-university-science-institute-asci/aalto-university-science-institute-international-summer-research-programme",
+      "summary": "Selected bachelor's and master's students are employed full-time as research assistants for 12 weeks in summer 2027 with a salary of €2,000 or more per month, with applications open 7-31 January 2027.",
+      "found_at": "2026-12-29T02:17:10.614Z"
+    },
+    {
+      "id": 189,
+      "title": "Stipendium Hungaricum Scholarship 2027-28 for Pakistani Master's Students",
+      "provider": "Government of Hungary / Tempus Public Foundation via HEC Pakistan",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-01-15",
+      "link": "https://nift.org.pk/stipendium-hungaricum-scholarship-pakistani-students/",
+      "summary": "The award covers full tuition, a HUF 43,700 monthly stipend, a free dormitory place or HUF 40,000 monthly housing contribution and medical insurance, with applications required on both the Hungarian and HEC portals.",
+      "found_at": "2026-12-29T02:17:10.577Z"
+    },
     {
       "id": 188,
       "title": "Türkiye Burslari Scholarship 2027 — Fully Funded Master's in Turkey",
