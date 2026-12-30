@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-29",
+  "last_updated": "2026-12-30",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,39 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 198,
+      "title": "NTU Global Connect Fellowship Summer 2027",
+      "provider": "Nanyang Technological University Singapore",
+      "country": "Singapore",
+      "type": "Research Internship",
+      "deadline": "2027-02-15",
+      "link": "https://www.inter.chula.ac.th/funding-opportunity/41469/",
+      "summary": "Fully funded two-month research fellowship 1 July-31 August 2027 for final-year bachelor's students graduating in 2027 or 2028, with SGD 5,000 stipend and complimentary housing, applications 15 Jan-15 Feb 2027.",
+      "found_at": "2026-12-30T02:17:06.572Z"
+    },
+    {
+      "id": 197,
+      "title": "KAUST Graduate Fellowship Fall 2027 (Round 3)",
+      "provider": "King Abdullah University of Science and Technology (KAUST)",
+      "country": "Saudi Arabia",
+      "type": "Masters",
+      "deadline": "2027-03-21",
+      "link": "https://matrixediq.com/en/scholarships/kaust-graduate-admissions-saudi-arabia/",
+      "summary": "Fully funded KAUST MS fellowship for Fall 2027 covering tuition up to USD 35,000/year, USD 20,000/year stipend, housing, insurance and travel, with Round 3 closing 21 March 2027.",
+      "found_at": "2026-12-30T02:17:06.556Z"
+    },
+    {
+      "id": 196,
+      "title": "SMACCs Erasmus Mundus Joint Master in Smart Cities and Communities 2027",
+      "provider": "Erasmus Mundus / University of Mons consortium",
+      "country": "Belgium, Spain, Greece, Finland",
+      "type": "Masters",
+      "deadline": "2027-02-01",
+      "link": "https://opportunitygarden.org/blog/smaccs-erasmus-mundus-smart-cities-masters-2027/",
+      "summary": "Fully funded two-year Erasmus Mundus master's for Sep 2027 entry covering EUR 1,400/month for up to 24 months with no tuition fees for scholarship holders.",
+      "found_at": "2026-12-30T02:17:06.520Z"
+    },
     {
       "id": 195,
       "title": "Chang'an University CSC Type B Scholarship 2027-28 — Engineering Master's First Batch",
