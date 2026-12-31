@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-30",
+  "last_updated": "2026-12-31",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,72 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 204,
+      "title": "Australia Awards Scholarships Pakistan - Next Round Reopening Early 2027",
+      "provider": "Australian Government DFAT / Australia Awards Pakistan",
+      "country": "Australia",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://learnzora.com/australia-awards-scholarship-pakistan-apply-online/",
+      "summary": "Fully funded Australian government master's scholarship for Pakistanis that the Pakistan programme says will reopen in early 2027, with exact next-round dates not yet published.",
+      "found_at": "2026-12-31T02:17:39.078Z"
+    },
+    {
+      "id": 203,
+      "title": "KAUST Fellowship Fall 2027 MS (Round 3)",
+      "provider": "King Abdullah University of Science and Technology (KAUST)",
+      "country": "Saudi Arabia",
+      "type": "Fellowship",
+      "deadline": "2027-03-21",
+      "link": "https://opportunitiesnexus.com/kaust-scholarship-2027/",
+      "summary": "KAUST Fellowship for admitted MS students covers full tuition and bench fees, USD 20,000 per year living allowance, housing, medical cover and relocation, with Round 3 running 4 January to 21 March 2027.",
+      "found_at": "2026-12-31T02:17:39.057Z"
+    },
+    {
+      "id": 202,
+      "title": "Queen Elizabeth Commonwealth Scholarships (QECS) 2027-28 Cycle 1",
+      "provider": "Association of Commonwealth Universities (ACU)",
+      "country": "Commonwealth low/middle-income countries",
+      "type": "Masters",
+      "deadline": "2027-01-13",
+      "link": "https://interscholar.org/queen-elizabeth-commonwealth-scholarships-2027/",
+      "summary": "Fully funded two-year master's in a low- or middle-income Commonwealth country other than your own, including listed courses such as Makerere University MSc Renewable Energy.",
+      "found_at": "2026-12-31T02:17:39.030Z"
+    },
+    {
+      "id": 201,
+      "title": "Stipendium Hungaricum 2027/28 for Pakistani Students",
+      "provider": "Tempus Public Foundation / HEC Pakistan",
+      "country": "Hungary",
+      "type": "Masters",
+      "deadline": "2027-02-01",
+      "link": "https://www.thefundedstudent.com/blog/stipendium-hungaricum-pakistan",
+      "summary": "Fully funded Hungarian government scholarship for Pakistanis covering tuition, monthly stipend, housing support and insurance, requiring applications on both the Hungarian and HEC portals.",
+      "found_at": "2026-12-31T02:17:39.003Z"
+    },
+    {
+      "id": 200,
+      "title": "Türkiye Burslari (Türkiye Scholarships) 2027 Master's",
+      "provider": "Presidency for Turks Abroad and Related Communities (YTB)",
+      "country": "Türkiye",
+      "type": "Masters",
+      "deadline": "2027-02-20",
+      "link": "https://study.mihora.tech/blog/turkiye-burslari-2027-complete-guide/",
+      "summary": "Fully funded Turkish government master's scholarship opening 10 January 2027 covering tuition, monthly stipend, accommodation, health insurance, flights and a Turkish language course.",
+      "found_at": "2026-12-31T02:17:38.980Z"
+    },
+    {
+      "id": 199,
+      "title": "EU-CORE Erasmus Mundus Master on Control of Renewable Energy Systems 2027-2029",
+      "provider": "Erasmus Mundus / EU-CORE Consortium",
+      "country": "France, Germany, Croatia",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://opportunitylab.net/eu-core-erasmus-mundus-renewable-energy-control-scholarship-2027-2029/",
+      "summary": "About 20 Erasmus Mundus scholarships cover full tuition plus EUR 1,400 per month for 24 months for a renewable-energy control master's starting September 2027.",
+      "found_at": "2026-12-31T02:17:38.951Z"
+    },
     {
       "id": 198,
       "title": "NTU Global Connect Fellowship Summer 2027",
@@ -2054,39 +2120,6 @@
       "link": "https://scholarmena.com/scholarship/clarendon-scholarship-oxford-2027/",
       "summary": "A fully funded Oxford master's or DPhil award covering course fees plus a living-expenses grant, with automatic consideration for anyone applying to an eligible graduate course by its December 2026 or January 2027 scholarship deadline.",
       "found_at": "2026-11-08T02:17:23.091Z"
-    },
-    {
-      "id": 3,
-      "title": "Commonwealth Shared Scholarships 2027/28",
-      "provider": "Commonwealth Scholarship Commission (UK)",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://www.birmingham.ac.uk/study/scholarships-funding/commonwealth-shared-scholarship-scheme-1",
-      "summary": "A fully funded one-year taught master's in the UK for citizens of eligible Commonwealth countries including Pakistan, covering tuition, return airfare and a living allowance.",
-      "found_at": "2026-11-08T02:17:23.040Z"
-    },
-    {
-      "id": 2,
-      "title": "Erasmus Mundus STEPS — Sustainable Transportation and Electric Power Systems (2027)",
-      "provider": "Erasmus Mundus / University of Oviedo",
-      "country": "Spain / Germany / Italy / Portugal",
-      "type": "Masters",
-      "deadline": "2027-01-08",
-      "link": "https://opportunitiesforeveryone.net/erasmus-mundus-steps-scholarship-2027-fully-funded-masters-in-sustainable-transportation-and-electric-power-systems/",
-      "summary": "A fully funded two-year Erasmus Mundus Joint Master in renewable energy, electric power systems and electric mobility, with a scholarship contribution of €1,400 per month for up to 24 months.",
-      "found_at": "2026-11-08T02:17:23.013Z"
-    },
-    {
-      "id": 1,
-      "title": "Erasmus Mundus GrEnFIn — Greening Energy Market and Finance (2027–28)",
-      "provider": "Erasmus Mundus / University of Bologna",
-      "country": "Italy / Germany / France",
-      "type": "Masters",
-      "deadline": "2027-01-07",
-      "link": "https://greening-energy-market-finance-emjm.eu/news/call-for-applications-2027-2028",
-      "summary": "A fully funded two-year Erasmus Mundus Joint Master training Sustainable Energy Experts across Bologna, Munich and Paris, with tracks in Renewable Technologies, Environmental Finance and Climate & Business.",
-      "found_at": "2026-11-08T02:17:22.970Z"
     }
   ],
   "documents": [
