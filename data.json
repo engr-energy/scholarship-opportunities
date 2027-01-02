@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-01",
+  "last_updated": "2027-01-02",
   "owner": "Muhammad Ismail — BS Energy Engineering, UET Peshawar (graduating July 2027)",
   "opportunities": [
     {
@@ -108,6 +108,72 @@
     }
   ],
   "discoveries": [
+    {
+      "id": 215,
+      "title": "Australia Awards Scholarships in Pakistan – reopening early 2027",
+      "provider": "Australian Government / Australia Awards Pakistan",
+      "country": "Australia",
+      "type": "Masters",
+      "deadline": null,
+      "link": "https://www.scholarships.com.pk/scholarship/australia-awards-scholarships-pakistan",
+      "summary": "Fully funded master's in Australia covering return travel, establishment allowance, full tuition, living contribution and health cover, with the Pakistan site stating applications reopen in early 2027.",
+      "found_at": "2027-01-02T02:16:52.564Z"
+    },
+    {
+      "id": 214,
+      "title": "DAAD EPOS ENREM Master's 2027/28 – Environment and Resources Management",
+      "provider": "DAAD EPOS / TH Köln",
+      "country": "Germany",
+      "type": "Masters",
+      "deadline": "2027-01-31",
+      "link": "https://fullyfundedscholar.com/daad-epos-scholarship-2027/",
+      "summary": "DAAD EPOS funding of €992 per month plus insurance and travel allowance for the ENREM double-degree master's, noting EPOS generally requires two years' professional experience.",
+      "found_at": "2027-01-02T02:16:52.552Z"
+    },
+    {
+      "id": 213,
+      "title": "Chinese Government Scholarship 2027 via HEC Pakistan (CSC Type A)",
+      "provider": "China Scholarship Council / HEC Pakistan",
+      "country": "China",
+      "type": "Masters",
+      "deadline": "2027-01-05",
+      "link": "https://www.pakunifinder.com/blog/chinese-government-scholarship-2027-28-pakistan-hec",
+      "summary": "CSC scholarship for Pakistani master's applicants covering tuition, accommodation or housing allowance, medical insurance and a monthly stipend.",
+      "found_at": "2027-01-02T02:16:52.540Z"
+    },
+    {
+      "id": 212,
+      "title": "Queen Elizabeth Commonwealth Scholarships 2027–28 Cycle 1",
+      "provider": "Association of Commonwealth Universities",
+      "country": "Commonwealth countries",
+      "type": "Masters",
+      "deadline": "2027-01-13",
+      "link": "https://abroadbridge.blog/queen-elizabeth-commonwealth-scholarships-2027/",
+      "summary": "Fully funded two-year master's at a listed low- or middle-income Commonwealth university covering tuition, living allowance, return flights and an arrival allowance.",
+      "found_at": "2027-01-02T02:16:52.528Z"
+    },
+    {
+      "id": 211,
+      "title": "RESCO Erasmus Mundus Scholarship 2027 – Renewable Energy and Sustainable Construction",
+      "provider": "Erasmus Mundus",
+      "country": "Europe",
+      "type": "Masters",
+      "deadline": "2027-02-28",
+      "link": "https://fund2learn.hahuprime.com/resco-erasmus-mundus-scholarship-2027/",
+      "summary": "Erasmus Mundus Joint Master for 2027–2029 providing a full tuition waiver and €1,400 per month for 24 months.",
+      "found_at": "2027-01-02T02:16:52.514Z"
+    },
+    {
+      "id": 210,
+      "title": "DENSYS Erasmus Mundus Scholarship 2027 – Decentralised Smart Energy Systems",
+      "provider": "Erasmus Mundus / Université de Lorraine",
+      "country": "France",
+      "type": "Masters",
+      "deadline": "2027-01-26",
+      "link": "https://scholarsworld.ng/densys-erasmus-mundus-scholarship-france/",
+      "summary": "Fully funded Erasmus Mundus Joint Master in decentralised smart energy systems covering participation costs, insurance and a €1,400 monthly allowance.",
+      "found_at": "2027-01-02T02:16:52.487Z"
+    },
     {
       "id": 209,
       "title": "ISTA PhD Programme 2027 - Salaried Doctoral Positions",
@@ -2065,72 +2131,6 @@
       "link": "https://scholarshipsland.com/university-of-science-and-technology-of-china/",
       "summary": "Fully funded CSC master's or PhD at USTC, with the online application period running 25 October 2026 to 20 January 2027.",
       "found_at": "2026-11-10T02:17:58.512Z"
-    },
-    {
-      "id": 15,
-      "title": "Erasmus Mundus GrEnFIn Joint Master 2027–2029 — Greening Energy Market and Finance",
-      "provider": "Erasmus Mundus / University of Bologna",
-      "country": "Europe",
-      "type": "Masters",
-      "deadline": "2027-01-07",
-      "link": "https://greening-energy-market-finance-emjm.eu/application",
-      "summary": "Fully funded two-year joint master's in greening energy markets and finance across Italy, Germany and France, covering participation costs plus €1,400 per month for top-ranked applicants.",
-      "found_at": "2026-11-10T02:17:58.469Z"
-    },
-    {
-      "id": 14,
-      "title": "KAUST Visiting Student Research Program (VSRP) 2027",
-      "provider": "King Abdullah University of Science and Technology",
-      "country": "Saudi Arabia",
-      "type": "Internship",
-      "deadline": null,
-      "link": "https://opportunitiescorners.com/kaust-vsrp-internship-2027/",
-      "summary": "Fully funded 3–6 month research internship in energy and other STEM fields with a $1,000/month stipend, accommodation, flights and insurance, with applications open all year.",
-      "found_at": "2026-11-09T02:17:53.891Z"
-    },
-    {
-      "id": 13,
-      "title": "HUST CSC Scholarship 2027 — Chinese Government Scholarship Type B",
-      "provider": "Chinese Government Scholarship / Huazhong University of Science and Technology",
-      "country": "China",
-      "type": "Masters",
-      "deadline": "2027-02-25",
-      "link": "https://daadscholarship.com/ms-phd-scholarships-2027-open-at-huazhong-university-of-science-and-technology-hust/",
-      "summary": "Fully funded CSC Type B master's at Huazhong University of Science and Technology covering tuition, accommodation, stipend and insurance, including a Silk Road route that lists Pakistan.",
-      "found_at": "2026-11-09T02:17:53.861Z"
-    },
-    {
-      "id": 12,
-      "title": "Stipendium Hungaricum Scholarship 2027–28",
-      "provider": "Government of Hungary / Tempus Public Foundation",
-      "country": "Hungary",
-      "type": "Masters",
-      "deadline": "2027-01-15",
-      "link": "http://scholarshipsjet.com/2026/07/13/stipendium-hungaricum-2027-fully-funded-hungarian-government-scholarship/",
-      "summary": "Fully funded master's in Hungary covering tuition, housing allowance, medical insurance and a HUF 43,700/month stipend, applied for through both Tempus and the home-country Sending Partner.",
-      "found_at": "2026-11-09T02:17:53.835Z"
-    },
-    {
-      "id": 11,
-      "title": "Commonwealth Shared Scholarships 2027–28",
-      "provider": "Commonwealth Scholarship Commission",
-      "country": "United Kingdom",
-      "type": "Masters",
-      "deadline": "2026-12-08",
-      "link": "https://www.studywithalizubair.com/blog/commonwealth-scholarship-2027-28-pakistan",
-      "summary": "Fully funded taught master's at participating UK universities, with applications opening 10 November 2026 and closing 8 December 2026.",
-      "found_at": "2026-11-09T02:17:53.796Z"
-    },
-    {
-      "id": 10,
-      "title": "MEXT Scholarship 2027 at Institute of Science Tokyo — International Graduate Program (A)",
-      "provider": "MEXT (Government of Japan) / Institute of Science Tokyo",
-      "country": "Japan",
-      "type": "Masters",
-      "deadline": "2026-11-22",
-      "link": "https://www.studyabroadwitharbaz.com/2026/10/mext-scholarship-science-tokyo-2027.html",
-      "summary": "A fully funded MEXT scholarship for master's and doctoral study in science and engineering at Science Tokyo starting September 2027, covering tuition and a monthly living allowance via university nomination.",
-      "found_at": "2026-11-08T02:17:23.200Z"
     }
   ],
   "documents": [
